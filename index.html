@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEONVERSE | Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090817;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #111027;
+}
+
+.logo {
+  color: #45eaff;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  background:
+    radial-gradient(circle at top, #57206d, transparent 60%),
+    #090817;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 8vw, 70px);
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #45eaff;
+}
+
+.hero p {
+  color: #c3bfd7;
+  line-height: 1.8;
+  max-width: 500px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 25px;
+  background: #ff43ce;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+h2 {
+  color: #45eaff;
+  margin-bottom: 25px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #17152e;
+  border: 1px solid #34304f;
+  padding: 28px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: #ff43ce;
+  box-shadow: 0 0 20px #ff43ce35;
+}
+
+.card h3 {
+  color: #ff65d8;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #c3bfd7;
+  line-height: 1.7;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  background: #111027;
+  color: #aaa;
+}
+
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  nav a {
+    margin: 0 7px;
+    font-size: 13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">NEONVERSE.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>WELCOME TO <span>MY WORLD</span></h1>
+  <p>
+    I'm YOUR NAME — a student, technology enthusiast
+    and aspiring developer. Welcome to my digital universe!
+  </p>
+  <a class="btn" href="#projects">Explore My Projects</a>
+</div>
+
+<section id="about">
+  <h2>ABOUT ME</h2>
+  <div class="card">
+    <p>
+      Hello! I'm JUHITH. I love technology, anime,
+      programming and learning new things.
+      This is my personal portfolio website.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>MY SKILLS</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>HTML</h3>
+      <p>Creating website structures.</p>
+    </div>
+    <div class="card">
+      <h3>CSS</h3>
+      <p>Designing beautiful websites.</p>
+    </div>
+    <div class="card">
+      <h3>JavaScript</h3>
+      <p>Making websites interactive.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>MY PROJECTS</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Portfolio</h3>
+      <p>My first personal website.</p>
+    </div>
+    <div class="card">
+      <h3>Cyber Lab</h3>
+      <p>My ethical cybersecurity learning project.</p>
+    </div>
+    <div class="card">
+      <h3>Future Project</h3>
+      <p>More exciting creations coming soon.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 NEONVERSE | Created by YOUR NAME
+</footer>
+
+</body>
+</html>
+
+
+
